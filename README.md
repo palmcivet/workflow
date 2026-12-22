@@ -15,5 +15,5 @@ npx skills add https://github.com/palmcivet/workflow --skill code-refine
 
 ## Skill 列表
 
-- [`code-review`](skills/code-review/SKILL.md)：按分层模型做只读代码评审，输出连续编号报告
-- [`code-refine`](skills/code-refine/SKILL.md)：承接 CR 质疑与不符合预期的反馈，先核实并探讨对齐，确认后做最小改动并验证
+- [`code-review`](skills/code-review/SKILL.md)：按分层模型做只读代码评审，输出带编号的结论
+- [`code-refine`](skills/code-refine/SKILL.md)：承接 CR 意见和不符合预期的反馈，先核实并探讨对齐，确认后做最小改动并验证
